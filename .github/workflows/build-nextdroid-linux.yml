@@ -1,0 +1,52 @@
+name: Build NextDroid Linux
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "distro/**"
+      - ".github/workflows/build-nextdroid-linux.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-iso:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install live-build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y             live-build             debootstrap             squashfs-tools             xorriso             grub-pc-bin             grub-efi-amd64-bin             mtools             dosfstools             shellcheck
+
+      - name: Check Wi-Fi helper
+        run: shellcheck -s bash distro/config/includes.chroot/usr/local/bin/wifi-menu
+
+      - name: Configure Debian Live
+        working-directory: distro
+        run: |
+          sudo lb config             --distribution trixie             --architectures amd64             --archive-areas "main contrib non-free non-free-firmware"             --binary-images iso-hybrid             --debian-installer none             --apt-recommends true             --bootappend-live "boot=live components username=nextdroid hostname=nextdroid"
+
+      - name: Build ISO
+        working-directory: distro
+        run: sudo lb build
+
+      - name: Prepare artifact
+        if: always()
+        run: |
+          mkdir -p dist
+          sudo find distro -maxdepth 1 -type f -name "*.iso" -exec cp {} dist/ \; || true
+          sudo chown -R "$USER":"$USER" dist
+
+      - name: Upload ISO
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nextdroid-linux-iso
+          path: dist/*.iso
+          if-no-files-found: error
+          retention-days: 14
