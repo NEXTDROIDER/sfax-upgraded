@@ -31,6 +31,9 @@ jobs:
         run: |
           sudo lb config             --distribution trixie             --architectures amd64             --archive-areas "main contrib non-free non-free-firmware"             --binary-images iso-hybrid             --debian-installer none             --apt-recommends true             --bootappend-live "boot=live components username=nextdroid hostname=nextdroid"
 
+      - name: Set Wi-Fi helper executable
+        run: sudo chmod +x distro/config/includes.chroot/usr/local/bin/wifi-menu
+
       - name: Build ISO
         working-directory: distro
         run: sudo lb build
