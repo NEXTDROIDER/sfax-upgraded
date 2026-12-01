@@ -42,8 +42,11 @@ jobs:
         run: |
           sudo lb clean --purge
           sudo lb config \
+            --mode debian \
             --distribution trixie \
             --architectures amd64 \
+            --linux-packages linux-image \
+            --linux-flavours amd64 \
             --archive-areas "main contrib non-free non-free-firmware" \
             --mirror-bootstrap https://deb.debian.org/debian/ \
             --mirror-chroot https://deb.debian.org/debian/ \
@@ -66,7 +69,7 @@ jobs:
         if: always()
         run: |
           mkdir -p dist
-          sudo find distro -maxdepth 1 -type f -name "*.iso" -exec cp {} dist/ \; || true
+          sudo find distro -maxdepth 1 -type f -name "*.iso" -exec cp {} dist/ \\; || true
           sudo chown -R "$USER":"$USER" dist
 
       - name: Upload ISO
