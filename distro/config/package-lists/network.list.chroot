@@ -1,0 +1,17 @@
+network-manager
+dialog
+iw
+rfkill
+wpasupplicant
+firmware-linux
+firmware-iwlwifi
+firmware-realtek
+firmware-atheros
+firmware-brcm80211
+firmware-misc-nonfree
+ca-certificates
+curl
+sudo
+less
+nano
+iproute2
