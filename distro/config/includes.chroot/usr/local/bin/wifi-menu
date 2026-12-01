@@ -42,7 +42,7 @@ esac
 
 password=""
 if [[ "$security" != "open" ]]; then
-  password="$(dialog --stdout --title "Wi-Fi password" --insecure --passwordbox "Enter the password for \"$ssid\":" 10 64)" || exit 0
+  password="$(dialog --stdout --title "Wi-Fi password" --passwordbox "Enter the password for \"$ssid\":" 10 64)" || exit 0
   if (("${#password}" < 8 || "${#password}" > 63)); then
     unset password
     dialog --msgbox "For WPA2/WPA3-Personal, the passphrase must be 8–63 characters." 8 68
