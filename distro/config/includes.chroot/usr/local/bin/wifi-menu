@@ -1,0 +1,77 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+
+APP_NAME="NextDroid Linux Wi-Fi"
+command -v dialog >/dev/null 2>&1 || { echo "dialog is not installed"; exit 1; }
+command -v nmcli >/dev/null 2>&1 || { echo "NetworkManager is not installed"; exit 1; }
+
+iface="$(nmcli -t -f DEVICE,TYPE device status | awk -F: '$2 == "wifi" {print $1; exit}')"
+if [[ -z "${iface:-}" ]]; then
+  dialog --msgbox "Wi-Fi adapter not found. Check that the adapter and its firmware are available." 8 64
+  exit 1
+fi
+
+nmcli radio wifi on
+nmcli device wifi rescan ifname "$iface" >/dev/null 2>&1 || true
+mapfile -t networks < <(nmcli -g SSID device wifi list ifname "$iface" --rescan yes | sed '/^[[:space:]]*$/d' | sort -u)
+
+if (("${#networks[@]}" == 0)); then
+  dialog --msgbox "No Wi-Fi networks found. Move closer to an access point and try again." 8 64
+  exit 1
+fi
+
+menu_items=()
+for i in "${!networks[@]}"; do
+  menu_items+=("$((i + 1))" "${networks[$i]}")
+done
+
+choice="$(dialog --stdout --title "$APP_NAME" --menu "Select a Wi-Fi network:" 18 76 10 "${menu_items[@]}")" || exit 0
+ssid="${networks[$((choice - 1))]}"
+
+security="$(dialog --stdout --title "Wi-Fi security" --menu "Select the security used by \"$ssid\":" 13 60 3 \
+  wpa3 "WPA3-Personal (SAE)" \
+  wpa2 "WPA2-Personal (PSK)" \
+  open "None (open network)")" || exit 0
+
+case "$security" in
+  wpa3) key_mgmt="sae" ;;
+  wpa2) key_mgmt="wpa-psk" ;;
+  open) key_mgmt="none" ;;
+  *) exit 1 ;;
+esac
+
+password=""
+if [[ "$security" != "open" ]]; then
+  password="$(dialog --stdout --title "Wi-Fi password" --insecure --passwordbox "Enter the password for \"$ssid\":" 10 64)" || exit 0
+  if (("${#password}" < 8 || "${#password}" > 63)); then
+    unset password
+    dialog --msgbox "For WPA2/WPA3-Personal, the passphrase must be 8–63 characters." 8 68
+    exit 1
+  fi
+fi
+
+connection_name="nextdroid-wifi"
+nmcli connection delete "$connection_name" >/dev/null 2>&1 || true
+
+if ! nmcli connection add type wifi ifname "$iface" con-name "$connection_name" ssid "$ssid" wifi-sec.key-mgmt "$key_mgmt" >/dev/null; then
+  unset password
+  dialog --msgbox "Could not create the Wi-Fi connection profile." 8 64
+  exit 1
+fi
+
+if [[ "$security" != "open" ]]; then
+  if ! nmcli connection modify "$connection_name" wifi-sec.psk "$password"; then
+    unset password
+    nmcli connection delete "$connection_name" >/dev/null 2>&1 || true
+    dialog --msgbox "Could not save the Wi-Fi password." 8 64
+    exit 1
+  fi
+fi
+unset password
+
+if nmcli connection up "$connection_name"; then
+  dialog --msgbox "Connected to: $ssid\n\nNetworkManager is managing this connection." 9 64
+else
+  dialog --msgbox "Connection failed. Check the selected security type, password, signal, and adapter support." 9 70
+  exit 1
+fi
