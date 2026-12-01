@@ -34,6 +34,28 @@ jobs:
             dosfstools \
             shellcheck
 
+      - name: Fix live-build Debian Contents index path
+        run: |
+          sudo python3 - <<'PY'
+          from pathlib import Path
+
+          path = Path("/usr/lib/live/build/lb_chroot_linux-image")
+          content = path.read_text()
+          replacements = {
+              '${LB_PARENT_MIRROR_CHROOT}/dists/${LB_PARENT_DISTRIBUTION}/Contents-${LB_ARCHITECTURES}.gz': '${LB_PARENT_MIRROR_CHROOT}/dists/${LB_PARENT_DISTRIBUTION}/main/Contents-${LB_ARCHITECTURES}.gz',
+              '${LB_MIRROR_CHROOT}/dists/${LB_DISTRIBUTION}/Contents-${LB_ARCHITECTURES}.gz': '${LB_MIRROR_CHROOT}/dists/${LB_DISTRIBUTION}/main/Contents-${LB_ARCHITECTURES}.gz',
+          }
+          changed = 0
+          for old, new in replacements.items():
+              if old in content:
+                  content = content.replace(old, new)
+                  changed += 1
+          if changed == 0:
+              raise SystemExit("Could not find the expected Contents URL in live-build")
+          path.write_text(content)
+          print(f"Patched {changed} Debian Contents URL(s)")
+          PY
+
       - name: Check Wi-Fi helper
         run: shellcheck -s bash distro/config/includes.chroot/usr/local/bin/wifi-menu
 
