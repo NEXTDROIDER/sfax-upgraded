@@ -1,0 +1,295 @@
+[
+  {
+    "name": "openjdk-17",
+    "version": "1.0.0",
+    "description": "Java 17 runtime and development tools",
+    "category": "languages",
+    "termux_packages": [
+      "openjdk-17"
+    ]
+  },
+  {
+    "name": "python",
+    "version": "1.0.0",
+    "description": "Python 3 interpreter and pip",
+    "category": "languages",
+    "termux_packages": [
+      "python",
+      "python-pip"
+    ]
+  },
+  {
+    "name": "nodejs",
+    "version": "1.0.0",
+    "description": "Node.js JavaScript runtime and npm",
+    "category": "languages",
+    "termux_packages": [
+      "nodejs"
+    ]
+  },
+  {
+    "name": "git",
+    "version": "1.0.0",
+    "description": "Git version control",
+    "category": "development",
+    "termux_packages": [
+      "git"
+    ]
+  },
+  {
+    "name": "clang-toolchain",
+    "version": "1.0.0",
+    "description": "Clang, Make, CMake and Ninja build tools",
+    "category": "development",
+    "termux_packages": [
+      "clang",
+      "make",
+      "cmake",
+      "ninja"
+    ]
+  },
+  {
+    "name": "rust",
+    "version": "1.0.0",
+    "description": "Rust compiler and Cargo",
+    "category": "languages",
+    "termux_packages": [
+      "rust"
+    ]
+  },
+  {
+    "name": "golang",
+    "version": "1.0.0",
+    "description": "Go compiler and tools",
+    "category": "languages",
+    "termux_packages": [
+      "golang"
+    ]
+  },
+  {
+    "name": "ruby",
+    "version": "1.0.0",
+    "description": "Ruby interpreter and RubyGems",
+    "category": "languages",
+    "termux_packages": [
+      "ruby"
+    ]
+  },
+  {
+    "name": "php",
+    "version": "1.0.0",
+    "description": "PHP CLI runtime",
+    "category": "languages",
+    "termux_packages": [
+      "php"
+    ]
+  },
+  {
+    "name": "perl",
+    "version": "1.0.0",
+    "description": "Perl interpreter",
+    "category": "languages",
+    "termux_packages": [
+      "perl"
+    ]
+  },
+  {
+    "name": "lua",
+    "version": "1.0.0",
+    "description": "Lua interpreter",
+    "category": "languages",
+    "termux_packages": [
+      "lua"
+    ]
+  },
+  {
+    "name": "bash-toolkit",
+    "version": "1.0.0",
+    "description": "Bash, coreutils, findutils, grep, sed and awk",
+    "category": "shell",
+    "termux_packages": [
+      "bash",
+      "coreutils",
+      "findutils",
+      "grep",
+      "sed",
+      "gawk"
+    ]
+  },
+  {
+    "name": "network-toolkit",
+    "version": "1.0.0",
+    "description": "curl, wget, OpenSSH and rsync",
+    "category": "network",
+    "termux_packages": [
+      "curl",
+      "wget",
+      "openssh",
+      "rsync"
+    ]
+  },
+  {
+    "name": "archive-toolkit",
+    "version": "1.0.0",
+    "description": "ZIP, unzip, tar and 7-Zip utilities",
+    "category": "utilities",
+    "termux_packages": [
+      "zip",
+      "unzip",
+      "tar",
+      "p7zip"
+    ]
+  },
+  {
+    "name": "media-toolkit",
+    "version": "1.0.0",
+    "description": "FFmpeg and ImageMagick command-line tools",
+    "category": "media",
+    "termux_packages": [
+      "ffmpeg",
+      "imagemagick"
+    ]
+  },
+  {
+    "name": "text-editors",
+    "version": "1.0.0",
+    "description": "Nano, Vim and less terminal tools",
+    "category": "utilities",
+    "termux_packages": [
+      "nano",
+      "vim",
+      "less"
+    ]
+  },
+  {
+    "name": "sqlite",
+    "version": "1.0.0",
+    "description": "SQLite database engine and CLI",
+    "category": "database",
+    "termux_packages": [
+      "sqlite"
+    ]
+  },
+  {
+    "name": "postgresql-client",
+    "version": "1.0.0",
+    "description": "PostgreSQL client tools",
+    "category": "database",
+    "termux_packages": [
+      "postgresql"
+    ]
+  },
+  {
+    "name": "dns-toolkit",
+    "version": "1.0.0",
+    "description": "DNS lookup and WHOIS utilities",
+    "category": "network",
+    "termux_packages": [
+      "dnsutils",
+      "whois"
+    ]
+  },
+  {
+    "name": "system-monitor",
+    "version": "1.0.0",
+    "description": "htop and process monitoring tools",
+    "category": "system",
+    "termux_packages": [
+      "htop",
+      "procps"
+    ]
+  },
+  {
+    "name": "android-platform-tools",
+    "version": "1.0.0",
+    "description": "ADB and Fastboot platform tools",
+    "category": "android",
+    "termux_packages": [
+      "android-tools"
+    ]
+  },
+  {
+    "name": "termux-api-tools",
+    "version": "1.0.0",
+    "description": "Termux:API command-line client",
+    "category": "android",
+    "termux_packages": [
+      "termux-api"
+    ]
+  },
+  {
+    "name": "font-toolkit",
+    "version": "1.0.0",
+    "description": "Fontconfig and FreeType utilities",
+    "category": "graphics",
+    "termux_packages": [
+      "fontconfig",
+      "freetype"
+    ]
+  },
+  {
+    "name": "mesa-tools",
+    "version": "1.0.0",
+    "description": "Mesa graphics libraries and utilities",
+    "category": "graphics",
+    "termux_packages": [
+      "mesa"
+    ]
+  },
+  {
+    "name": "python-imaging",
+    "version": "1.0.0",
+    "description": "Python imaging and numerical libraries",
+    "category": "python",
+    "termux_packages": [
+      "python",
+      "python-numpy",
+      "python-pillow"
+    ]
+  },
+  {
+    "name": "web-server",
+    "version": "1.0.0",
+    "description": "Nginx web server",
+    "category": "servers",
+    "termux_packages": [
+      "nginx"
+    ]
+  },
+  {
+    "name": "httpie",
+    "version": "1.0.0",
+    "description": "HTTPie command-line HTTP client",
+    "category": "network",
+    "termux_packages": [
+      "httpie"
+    ]
+  },
+  {
+    "name": "jq",
+    "version": "1.0.0",
+    "description": "jq JSON processor",
+    "category": "utilities",
+    "termux_packages": [
+      "jq"
+    ]
+  },
+  {
+    "name": "tree",
+    "version": "1.0.0",
+    "description": "Directory tree viewer",
+    "category": "utilities",
+    "termux_packages": [
+      "tree"
+    ]
+  },
+  {
+    "name": "rsync",
+    "version": "1.0.0",
+    "description": "Rsync file synchronization utility",
+    "category": "network",
+    "termux_packages": [
+      "rsync"
+    ]
+  }
+]

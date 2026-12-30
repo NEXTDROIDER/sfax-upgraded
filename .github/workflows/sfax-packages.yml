@@ -1,0 +1,56 @@
+name: Build SFAX package catalog
+on:
+  push:
+    paths:
+      - "packages/**"
+      - "build/apps/build_sfx"
+      - ".github/workflows/sfax-packages.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sfax-package-publish
+  cancel-in-progress: false
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: sudo apt-get update && sudo apt-get install -y jq zip
+      - name: Build package archives
+        run: bash packages/build-catalog.sh
+      - name: Update repository index and checksums
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root = Path("apt/aarch64")
+          index = root / "packages.json"
+          old = json.loads(index.read_text()) if index.exists() else []
+          by_name = {p["name"]: p for p in old}
+          for archive in sorted(root.glob("*-termux.sfx")):
+              if archive.name in ("sfax-build-sfx-1.0.0-termux.sfx", "zgames-pkg-1.0.0-termux.sfx"):
+                  continue
+              import zipfile
+              with zipfile.ZipFile(archive) as z:
+                  manifest = json.loads(z.read("manifest.json"))
+              entry = dict(manifest)
+              entry["url"] = archive.name
+              entry["sha256"] = hashlib.sha256(archive.read_bytes()).hexdigest()
+              by_name[entry["name"]] = entry
+          index.write_text(json.dumps(sorted(by_name.values(), key=lambda x:x["name"]), indent=2) + "\n")
+          print(f"Indexed {len(by_name)} packages")
+          PY
+      - name: Commit packages and index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apt/aarch64
+          if git diff --cached --quiet; then
+            echo "No package changes"
+          else
+            git commit -m "Build and publish SFAX package catalog"
+            git push
+          fi
