@@ -1,5 +1,245 @@
 [
   {
+    "name": "android-platform-tools",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "ADB and Fastboot platform tools",
+    "category": "android",
+    "url": "android-platform-tools-1.0.0-termux.sfx",
+    "sha256": "70255ad16cd92754339b69ddc9155e6175b966beab4ce39c8d9114f4790190b0"
+  },
+  {
+    "name": "archive-toolkit",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "ZIP, unzip, tar and 7-Zip utilities",
+    "category": "utilities",
+    "url": "archive-toolkit-1.0.0-termux.sfx",
+    "sha256": "bbf859e2218c6be5cecd5cf69541e40777f6389bf7ec7ca2be8fe8c4ee2abb44"
+  },
+  {
+    "name": "bash-toolkit",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Bash, coreutils, findutils, grep, sed and awk",
+    "category": "shell",
+    "url": "bash-toolkit-1.0.0-termux.sfx",
+    "sha256": "fccf268eb39f35e4da3a8219459206d0cc46daaff4f2a8a17e3761be1676b4fd"
+  },
+  {
+    "name": "clang-toolchain",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Clang, Make, CMake and Ninja build tools",
+    "category": "development",
+    "url": "clang-toolchain-1.0.0-termux.sfx",
+    "sha256": "628988fca3eb16d14f3ec6d5bcf5dd25cb9149f7f69247a4e9c9ffb1e45f25b9"
+  },
+  {
+    "name": "dns-toolkit",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "DNS lookup and WHOIS utilities",
+    "category": "network",
+    "url": "dns-toolkit-1.0.0-termux.sfx",
+    "sha256": "ab03c11088ede1dad011b30a3b49ed63b1b0c917780ce20aef130f7118fcace1"
+  },
+  {
+    "name": "font-toolkit",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Fontconfig and FreeType utilities",
+    "category": "graphics",
+    "url": "font-toolkit-1.0.0-termux.sfx",
+    "sha256": "606c874337b373699a3b9ed88d71fa6f2ece666f6cab04e1d4beb40d5f7e8542"
+  },
+  {
+    "name": "git",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Git version control",
+    "category": "development",
+    "url": "git-1.0.0-termux.sfx",
+    "sha256": "74135223c15b5318092e94ce7996f66e1ed6ccf0a9602c2d3865d3f53ae52d77"
+  },
+  {
+    "name": "golang",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Go compiler and tools",
+    "category": "languages",
+    "url": "golang-1.0.0-termux.sfx",
+    "sha256": "9968c066820fa2b043fc73ccad49390ea3929c58b72a3c417a165758ddcd1f4e"
+  },
+  {
+    "name": "httpie",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "HTTPie command-line HTTP client",
+    "category": "network",
+    "url": "httpie-1.0.0-termux.sfx",
+    "sha256": "1e8bf22393220363cdead25816db32c38171bb4032f65efb154b2644b969cb67"
+  },
+  {
+    "name": "jq",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "jq JSON processor",
+    "category": "utilities",
+    "url": "jq-1.0.0-termux.sfx",
+    "sha256": "18901d58dda749d105fcdd288e93a46b2c0fe11f99df5df3a728605b07bda3e5"
+  },
+  {
+    "name": "lua",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Lua interpreter",
+    "category": "languages",
+    "url": "lua-1.0.0-termux.sfx",
+    "sha256": "89a40b43abc7a7792e788664d79d5e5022f5c96a6106812d9e98099d2105fbce"
+  },
+  {
+    "name": "media-toolkit",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "FFmpeg and ImageMagick command-line tools",
+    "category": "media",
+    "url": "media-toolkit-1.0.0-termux.sfx",
+    "sha256": "d3a42fcdca423631c4c5f970aff8db37ad37a75995791b504ae10eea18f0c00a"
+  },
+  {
+    "name": "mesa-tools",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Mesa graphics libraries and utilities",
+    "category": "graphics",
+    "url": "mesa-tools-1.0.0-termux.sfx",
+    "sha256": "82f632c3fd202909fb07ab20da0586e64db50e3e8f0d209a87518be48357c5ac"
+  },
+  {
+    "name": "network-toolkit",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "curl, wget, OpenSSH and rsync",
+    "category": "network",
+    "url": "network-toolkit-1.0.0-termux.sfx",
+    "sha256": "0fb2c726b0e8b12f94575294f7ea6f3f31d53d2910eca6e84ed51e542c2e447d"
+  },
+  {
+    "name": "nodejs",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Node.js JavaScript runtime and npm",
+    "category": "languages",
+    "url": "nodejs-1.0.0-termux.sfx",
+    "sha256": "9c924892edfcb07ecda5506d6952959606233fe759a45ecc78930261fd32db69"
+  },
+  {
+    "name": "openjdk-17",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Java 17 runtime and development tools",
+    "category": "languages",
+    "url": "openjdk-17-1.0.0-termux.sfx",
+    "sha256": "7f21b8ab9edd5954df622c92ade59e0c2ed4980e9ae491dea9e2b621b06ab460"
+  },
+  {
+    "name": "perl",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Perl interpreter",
+    "category": "languages",
+    "url": "perl-1.0.0-termux.sfx",
+    "sha256": "3510f961228e9bd3ce78a657714a86aa07b29fa9ae5946ac3ae33dfdda4a29d9"
+  },
+  {
+    "name": "php",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "PHP CLI runtime",
+    "category": "languages",
+    "url": "php-1.0.0-termux.sfx",
+    "sha256": "33b143691ad6325a91cf3444cb9f51553111f5b50e0c645e0d9d79f15592ae49"
+  },
+  {
+    "name": "postgresql-client",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "PostgreSQL client tools",
+    "category": "database",
+    "url": "postgresql-client-1.0.0-termux.sfx",
+    "sha256": "2a72998ed1e5b48755037e10af9ad3e5bb4dfae0c895ab395c79e3bf7ea1faf9"
+  },
+  {
+    "name": "python",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Python 3 interpreter and pip",
+    "category": "languages",
+    "url": "python-1.0.0-termux.sfx",
+    "sha256": "e520cb91674893ab1e5921f8552bd71750843495912b77938cbde6f498f88088"
+  },
+  {
+    "name": "python-imaging",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Python imaging and numerical libraries",
+    "category": "python",
+    "url": "python-imaging-1.0.0-termux.sfx",
+    "sha256": "5872404502050b0706fafc583974e4183b5682c99c639f05e31e015c127ede63"
+  },
+  {
+    "name": "rsync",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Rsync file synchronization utility",
+    "category": "network",
+    "url": "rsync-1.0.0-termux.sfx",
+    "sha256": "7cb7ce16690b08e29d928c2e4962d8c2c21fe00707a039ecd42dfe48ac1a2029"
+  },
+  {
+    "name": "ruby",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Ruby interpreter and RubyGems",
+    "category": "languages",
+    "url": "ruby-1.0.0-termux.sfx",
+    "sha256": "68bbc3661ab9529a4aabf86daa152ee86e450abbd4ac1877cf034913f0c20f91"
+  },
+  {
+    "name": "rust",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Rust compiler and Cargo",
+    "category": "languages",
+    "url": "rust-1.0.0-termux.sfx",
+    "sha256": "7efbcc7052b4ee3456660cb384524f9510e8bb1cf86422d1d912584b818c867a"
+  },
+  {
     "name": "sfax-build-sfx",
     "version": "1.0.0",
     "architecture": "all",
@@ -7,6 +247,66 @@
     "description": "Installs the sfax .sfx package builder for Termux",
     "url": "sfax-build-sfx-1.0.0-termux.sfx",
     "sha256": "301c0c75f49e8c1befb80aa67ea5fa3d28db7ed49c1398066478fcefd4fdab97"
+  },
+  {
+    "name": "sqlite",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "SQLite database engine and CLI",
+    "category": "database",
+    "url": "sqlite-1.0.0-termux.sfx",
+    "sha256": "3bd6b0e8fd5719855cd437189dfc7cd16988a3bbaf911bb9e3c667f97126eec1"
+  },
+  {
+    "name": "system-monitor",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "htop and process monitoring tools",
+    "category": "system",
+    "url": "system-monitor-1.0.0-termux.sfx",
+    "sha256": "3fe28de0384eb46e5503d27aef81cc3c67b85369774447ac603e5a6f4b380452"
+  },
+  {
+    "name": "termux-api-tools",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Termux:API command-line client",
+    "category": "android",
+    "url": "termux-api-tools-1.0.0-termux.sfx",
+    "sha256": "703985f8729a93ad3e649ba3552d88a992cf07a194e90d415a4a4740eba7864d"
+  },
+  {
+    "name": "text-editors",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Nano, Vim and less terminal tools",
+    "category": "utilities",
+    "url": "text-editors-1.0.0-termux.sfx",
+    "sha256": "022694c91de5a93688166f1bd58298dc351b9990bae55e27d5943beb892e247e"
+  },
+  {
+    "name": "tree",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Directory tree viewer",
+    "category": "utilities",
+    "url": "tree-1.0.0-termux.sfx",
+    "sha256": "82c70f4f441f0904c893edde19d39fa6f763f41eb91e0ef89f9a48a371b6a29e"
+  },
+  {
+    "name": "web-server",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Nginx web server",
+    "category": "servers",
+    "url": "web-server-1.0.0-termux.sfx",
+    "sha256": "095b3dc281ca729309731bc9bed472e91c89400c488f218f09ef1d222162428b"
   },
   {
     "name": "zgames-pkg",
