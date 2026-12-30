@@ -1,5 +1,15 @@
 [
   {
+    "name": "age",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Simple file encryption tool",
+    "category": "security",
+    "url": "age-1.0.0-termux.sfx",
+    "sha256": "b760cff69d7ed40455ca0226e90b95d322662ca3f12473bec4dfc21d8cc61e5e"
+  },
+  {
     "name": "android-platform-tools",
     "version": "1.0.0",
     "architecture": "all",
@@ -7,7 +17,7 @@
     "description": "ADB and Fastboot platform tools",
     "category": "android",
     "url": "android-platform-tools-1.0.0-termux.sfx",
-    "sha256": "70255ad16cd92754339b69ddc9155e6175b966beab4ce39c8d9114f4790190b0"
+    "sha256": "a52a08d57392c13ab46e12358162c4739f2d52be3a494d87e9fdc59af1945e8e"
   },
   {
     "name": "archive-toolkit",
@@ -17,7 +27,17 @@
     "description": "ZIP, unzip, tar and 7-Zip utilities",
     "category": "utilities",
     "url": "archive-toolkit-1.0.0-termux.sfx",
-    "sha256": "bbf859e2218c6be5cecd5cf69541e40777f6389bf7ec7ca2be8fe8c4ee2abb44"
+    "sha256": "60b111f6b0d126d3c59938fe4d0b7200fdef527b6ec1b523fd9ae5f179217960"
+  },
+  {
+    "name": "aria2",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Multi-protocol download utility",
+    "category": "network",
+    "url": "aria2-1.0.0-termux.sfx",
+    "sha256": "fe6899cef47192445d284d9605ccd8b0321d602b757e3fab80671ac139d32dea"
   },
   {
     "name": "bash-toolkit",
@@ -27,7 +47,27 @@
     "description": "Bash, coreutils, findutils, grep, sed and awk",
     "category": "shell",
     "url": "bash-toolkit-1.0.0-termux.sfx",
-    "sha256": "fccf268eb39f35e4da3a8219459206d0cc46daaff4f2a8a17e3761be1676b4fd"
+    "sha256": "6e7ec1cca8895e737f852b0a93f1b9ae2fd5e336ee3ce78fba9637fb8aeb06b6"
+  },
+  {
+    "name": "bat",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Syntax-highlighted cat replacement",
+    "category": "utilities",
+    "url": "bat-1.0.0-termux.sfx",
+    "sha256": "b6c3bf5719fa173f79bb81c49d5d297bc5f0d76b78f613f130f57fddfbcbc98c"
+  },
+  {
+    "name": "btop",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Interactive resource monitor",
+    "category": "system",
+    "url": "btop-1.0.0-termux.sfx",
+    "sha256": "e6746097451c7b65b1ad30b99603b59b362cfde71b9b7a23d53cc5dcb1785cb1"
   },
   {
     "name": "clang-toolchain",
@@ -37,7 +77,27 @@
     "description": "Clang, Make, CMake and Ninja build tools",
     "category": "development",
     "url": "clang-toolchain-1.0.0-termux.sfx",
-    "sha256": "628988fca3eb16d14f3ec6d5bcf5dd25cb9149f7f69247a4e9c9ffb1e45f25b9"
+    "sha256": "c4db9a8ba14311ce65560b2116154116f2f8207cf77774e2fb6973b3a6025a03"
+  },
+  {
+    "name": "cmatrix",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Terminal matrix-style display",
+    "category": "fun",
+    "url": "cmatrix-1.0.0-termux.sfx",
+    "sha256": "562fe583cf9efb3ea03b5beab54ec73e789ac298ffb8c125fb93b9be402c87e9"
+  },
+  {
+    "name": "cowsay",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Configurable terminal speech bubble",
+    "category": "fun",
+    "url": "cowsay-1.0.0-termux.sfx",
+    "sha256": "e695fce3b76bce0bde0bfd56335cf0742b168085395b69d53f84407c2052f579"
   },
   {
     "name": "dns-toolkit",
@@ -47,7 +107,67 @@
     "description": "DNS lookup and WHOIS utilities",
     "category": "network",
     "url": "dns-toolkit-1.0.0-termux.sfx",
-    "sha256": "ab03c11088ede1dad011b30a3b49ed63b1b0c917780ce20aef130f7118fcace1"
+    "sha256": "3339c2e190dbfe2962db4a7189b371e7394181e1b1725c6decc70cba4205d0b4"
+  },
+  {
+    "name": "doxygen",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Source code documentation generator",
+    "category": "development",
+    "url": "doxygen-1.0.0-termux.sfx",
+    "sha256": "c2e35c06f245af22ce546e897d75523b8ec890c020ba29baf107fc29247facb1"
+  },
+  {
+    "name": "eza",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Modern ls replacement",
+    "category": "utilities",
+    "url": "eza-1.0.0-termux.sfx",
+    "sha256": "e961a6528b981fd6586697e9de1a0d0b359e744652eedfed7f757b636b559785"
+  },
+  {
+    "name": "fastfetch",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Modern system information display",
+    "category": "system",
+    "url": "fastfetch-1.0.0-termux.sfx",
+    "sha256": "dfb8a33549f0fcd2e574ccfdde64de8e096dc3edbdd9544fa01a79fbd8cebcbc"
+  },
+  {
+    "name": "fd",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Fast user-friendly file finder",
+    "category": "utilities",
+    "url": "fd-1.0.0-termux.sfx",
+    "sha256": "b14c732eaa7a228c4bfea1222adcbb4429ed2dbb1020df3bfecc20d890659232"
+  },
+  {
+    "name": "figlet",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "ASCII text banner generator",
+    "category": "fun",
+    "url": "figlet-1.0.0-termux.sfx",
+    "sha256": "70eb1584330bb7e312c00f6de0a2ffac1a67c9043f012c33edb54f9af616cb52"
+  },
+  {
+    "name": "fish",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Friendly interactive shell",
+    "category": "shell",
+    "url": "fish-1.0.0-termux.sfx",
+    "sha256": "b844759ead41d76b1c0bcf7601db06c329c8bdcacd20c27ba6617a9be46f8b5d"
   },
   {
     "name": "font-toolkit",
@@ -57,7 +177,37 @@
     "description": "Fontconfig and FreeType utilities",
     "category": "graphics",
     "url": "font-toolkit-1.0.0-termux.sfx",
-    "sha256": "606c874337b373699a3b9ed88d71fa6f2ece666f6cab04e1d4beb40d5f7e8542"
+    "sha256": "cded794e24f1f6371c395483e35a942c205f46bad195193fdc45c830e0c3ca4d"
+  },
+  {
+    "name": "fortune",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Random quotation generator",
+    "category": "fun",
+    "url": "fortune-1.0.0-termux.sfx",
+    "sha256": "4a32f52f36f77e08bd3e44db1007095bbdec3122383608f2d82d79a2d4633f32"
+  },
+  {
+    "name": "fzf",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Command-line fuzzy finder",
+    "category": "shell",
+    "url": "fzf-1.0.0-termux.sfx",
+    "sha256": "92660d3356070fc4a3ca712bacc1b39b4fbba137716043b40d2df08cf66cc0c6"
+  },
+  {
+    "name": "gdb",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "GNU debugger",
+    "category": "development",
+    "url": "gdb-1.0.0-termux.sfx",
+    "sha256": "f5ad5d774f76521b700eddda44729833243f4456d5dbc8dfac8c242ea816cb76"
   },
   {
     "name": "git",
@@ -67,7 +217,17 @@
     "description": "Git version control",
     "category": "development",
     "url": "git-1.0.0-termux.sfx",
-    "sha256": "74135223c15b5318092e94ce7996f66e1ed6ccf0a9602c2d3865d3f53ae52d77"
+    "sha256": "8fe8ba275c7801eaa2978c9f6d8f0162884bbebce15529ee4d1e625325e81fcf"
+  },
+  {
+    "name": "gnupg",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "OpenPGP encryption and signing tools",
+    "category": "security",
+    "url": "gnupg-1.0.0-termux.sfx",
+    "sha256": "ec5c501138e17c26e55982752c08e8bb8e13dbe6e3ab6efda5b353331dfc5238"
   },
   {
     "name": "golang",
@@ -77,7 +237,17 @@
     "description": "Go compiler and tools",
     "category": "languages",
     "url": "golang-1.0.0-termux.sfx",
-    "sha256": "9968c066820fa2b043fc73ccad49390ea3929c58b72a3c417a165758ddcd1f4e"
+    "sha256": "3053d1418a1a1904bd1959fd077496c7dceb03238493eec5dbdcd4675480c5dc"
+  },
+  {
+    "name": "graphviz",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Graph visualization tools",
+    "category": "development",
+    "url": "graphviz-1.0.0-termux.sfx",
+    "sha256": "fa519106978e26ad487856f9bdb2620916c678891cad11c88655020e914f65d5"
   },
   {
     "name": "httpie",
@@ -87,7 +257,17 @@
     "description": "HTTPie command-line HTTP client",
     "category": "network",
     "url": "httpie-1.0.0-termux.sfx",
-    "sha256": "1e8bf22393220363cdead25816db32c38171bb4032f65efb154b2644b969cb67"
+    "sha256": "5998e8fd513af95d05c829f900ce4c42e9c782dca846a5e9c02c5d661c9005ca"
+  },
+  {
+    "name": "iperf3",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Network throughput measurement tool",
+    "category": "network",
+    "url": "iperf3-1.0.0-termux.sfx",
+    "sha256": "d0f11ff7989a048f77d5abbe3ed4f0103a599b95e4f42a4dc12bdcf88e59da41"
   },
   {
     "name": "jq",
@@ -97,7 +277,37 @@
     "description": "jq JSON processor",
     "category": "utilities",
     "url": "jq-1.0.0-termux.sfx",
-    "sha256": "18901d58dda749d105fcdd288e93a46b2c0fe11f99df5df3a728605b07bda3e5"
+    "sha256": "565958d3e845891b49b5726bd63bc4ca8d228f611becbe0c88d4142219fc324a"
+  },
+  {
+    "name": "libxml2-tools",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "XML command-line utilities",
+    "category": "documents",
+    "url": "libxml2-tools-1.0.0-termux.sfx",
+    "sha256": "5bcd0f0b1bbed9c260b37b41240d61a2a55fbac1022c76d0ce89dacfda1b3de9"
+  },
+  {
+    "name": "lldb",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "LLVM debugger",
+    "category": "development",
+    "url": "lldb-1.0.0-termux.sfx",
+    "sha256": "f2675852b78ea02071a7e2bda0a5239c9352e59b4855fe718673fd9ceeaaac71"
+  },
+  {
+    "name": "ltrace",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Dynamic library call tracer",
+    "category": "development",
+    "url": "ltrace-1.0.0-termux.sfx",
+    "sha256": "d450545526d5d877d9c1f4c97ea545e2e7a762b46ee547e0714026b0ae828e65"
   },
   {
     "name": "lua",
@@ -107,7 +317,7 @@
     "description": "Lua interpreter",
     "category": "languages",
     "url": "lua-1.0.0-termux.sfx",
-    "sha256": "89a40b43abc7a7792e788664d79d5e5022f5c96a6106812d9e98099d2105fbce"
+    "sha256": "365bb284e8d558eea59ed08284d97b1fcc138cefedf2947dcf74195fc2d6fcfe"
   },
   {
     "name": "media-toolkit",
@@ -117,7 +327,7 @@
     "description": "FFmpeg and ImageMagick command-line tools",
     "category": "media",
     "url": "media-toolkit-1.0.0-termux.sfx",
-    "sha256": "d3a42fcdca423631c4c5f970aff8db37ad37a75995791b504ae10eea18f0c00a"
+    "sha256": "6b565534f45ece873bbe89bc47a59372dd321f74aca1a73962461ce7e3acb01d"
   },
   {
     "name": "mesa-tools",
@@ -127,7 +337,47 @@
     "description": "Mesa graphics libraries and utilities",
     "category": "graphics",
     "url": "mesa-tools-1.0.0-termux.sfx",
-    "sha256": "82f632c3fd202909fb07ab20da0586e64db50e3e8f0d209a87518be48357c5ac"
+    "sha256": "7df8e9b67b3ab077172d82daecf38cc55998fc22f81ad8f31c838a38a607a978"
+  },
+  {
+    "name": "mosh",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Mobile shell for resilient remote sessions",
+    "category": "network",
+    "url": "mosh-1.0.0-termux.sfx",
+    "sha256": "9ea54b08c9327f1261d9e2e0953480353ab3551f862a3fbbcb6de79da3aa3f66"
+  },
+  {
+    "name": "mtr",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Network diagnostics and route monitor",
+    "category": "network",
+    "url": "mtr-1.0.0-termux.sfx",
+    "sha256": "435acab57198595ffcf50a1a17c00ffc64fdd55ff8243e29c2d344f214724e47"
+  },
+  {
+    "name": "ncdu",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Disk usage analyzer",
+    "category": "system",
+    "url": "ncdu-1.0.0-termux.sfx",
+    "sha256": "1684bb9dc7404633d50443c15ef821b9b89095d60e950560480bd9b786511ea1"
+  },
+  {
+    "name": "netcat",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "TCP and UDP connection utility",
+    "category": "network",
+    "url": "netcat-1.0.0-termux.sfx",
+    "sha256": "76f8c6229a4a552c8b334e86df6a35e910469acb40d94feef4b45e8d437300f3"
   },
   {
     "name": "network-toolkit",
@@ -137,7 +387,7 @@
     "description": "curl, wget, OpenSSH and rsync",
     "category": "network",
     "url": "network-toolkit-1.0.0-termux.sfx",
-    "sha256": "0fb2c726b0e8b12f94575294f7ea6f3f31d53d2910eca6e84ed51e542c2e447d"
+    "sha256": "da767ff5d7fe008207978d49371e1699bdaa8a6c4d3287c729378c74bacd1251"
   },
   {
     "name": "nodejs",
@@ -147,7 +397,7 @@
     "description": "Node.js JavaScript runtime and npm",
     "category": "languages",
     "url": "nodejs-1.0.0-termux.sfx",
-    "sha256": "9c924892edfcb07ecda5506d6952959606233fe759a45ecc78930261fd32db69"
+    "sha256": "7301ba16e4902063e4535a4e50f7d4a3444094145e940b633a477f8a74cf3150"
   },
   {
     "name": "openjdk-17",
@@ -157,7 +407,27 @@
     "description": "Java 17 runtime and development tools",
     "category": "languages",
     "url": "openjdk-17-1.0.0-termux.sfx",
-    "sha256": "7f21b8ab9edd5954df622c92ade59e0c2ed4980e9ae491dea9e2b621b06ab460"
+    "sha256": "1987eddeaddd6f55c4ad4fc5845c41db4b640f7b7174860b729790e7e2c6b2f2"
+  },
+  {
+    "name": "openssl-tool",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "OpenSSL command-line tools",
+    "category": "security",
+    "url": "openssl-tool-1.0.0-termux.sfx",
+    "sha256": "6a6582c8a4e26c36df1ce731f6cfa20f531132ef2659d90a184eb3c11c1c8680"
+  },
+  {
+    "name": "pandoc",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Universal document converter",
+    "category": "documents",
+    "url": "pandoc-1.0.0-termux.sfx",
+    "sha256": "01c517919c07f91722643691c140eeba2db67b003e7cd261cc17a91abc4680a8"
   },
   {
     "name": "perl",
@@ -167,7 +437,7 @@
     "description": "Perl interpreter",
     "category": "languages",
     "url": "perl-1.0.0-termux.sfx",
-    "sha256": "3510f961228e9bd3ce78a657714a86aa07b29fa9ae5946ac3ae33dfdda4a29d9"
+    "sha256": "0e3a020fbebf88d9c3414481e4da03e7aacc6d8d25241496c8837daf960c79c1"
   },
   {
     "name": "php",
@@ -177,7 +447,7 @@
     "description": "PHP CLI runtime",
     "category": "languages",
     "url": "php-1.0.0-termux.sfx",
-    "sha256": "33b143691ad6325a91cf3444cb9f51553111f5b50e0c645e0d9d79f15592ae49"
+    "sha256": "5eb45f5c0b79e8cbf5ff24ae75da217077c241682ce0dbfd604f0e7c32902516"
   },
   {
     "name": "postgresql-client",
@@ -187,7 +457,7 @@
     "description": "PostgreSQL client tools",
     "category": "database",
     "url": "postgresql-client-1.0.0-termux.sfx",
-    "sha256": "2a72998ed1e5b48755037e10af9ad3e5bb4dfae0c895ab395c79e3bf7ea1faf9"
+    "sha256": "bd423f011ac15268730c8d2c0c2da5ab7267f237065743d8809a3d5046defe1a"
   },
   {
     "name": "python",
@@ -197,7 +467,7 @@
     "description": "Python 3 interpreter and pip",
     "category": "languages",
     "url": "python-1.0.0-termux.sfx",
-    "sha256": "e520cb91674893ab1e5921f8552bd71750843495912b77938cbde6f498f88088"
+    "sha256": "a20816f24b40a6f9f55d4c7ec5d935f1ac51511b3c35d38686130569aeaacc26"
   },
   {
     "name": "python-imaging",
@@ -207,7 +477,27 @@
     "description": "Python imaging and numerical libraries",
     "category": "python",
     "url": "python-imaging-1.0.0-termux.sfx",
-    "sha256": "5872404502050b0706fafc583974e4183b5682c99c639f05e31e015c127ede63"
+    "sha256": "2b88b13ee1d2961d083daa2f5f73cea359254e3dc405f90b025d7a9c0f037f4f"
+  },
+  {
+    "name": "rclone",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Cloud storage synchronization tool",
+    "category": "network",
+    "url": "rclone-1.0.0-termux.sfx",
+    "sha256": "9c3fd1aa92202e346e62d5d455eb1c7a09bc6bdc47f972335512effaeed01cef"
+  },
+  {
+    "name": "ripgrep",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Fast recursive text search",
+    "category": "development",
+    "url": "ripgrep-1.0.0-termux.sfx",
+    "sha256": "ef80cca76c4305523e26d6ede4f065a6c2571989c2ddae99aaec22e5d4cbac26"
   },
   {
     "name": "rsync",
@@ -217,7 +507,7 @@
     "description": "Rsync file synchronization utility",
     "category": "network",
     "url": "rsync-1.0.0-termux.sfx",
-    "sha256": "7cb7ce16690b08e29d928c2e4962d8c2c21fe00707a039ecd42dfe48ac1a2029"
+    "sha256": "5642f2c976337d0d5980f0f837cfdeb6da6e184a2c027938a3e823c3697cbc7c"
   },
   {
     "name": "ruby",
@@ -227,7 +517,7 @@
     "description": "Ruby interpreter and RubyGems",
     "category": "languages",
     "url": "ruby-1.0.0-termux.sfx",
-    "sha256": "68bbc3661ab9529a4aabf86daa152ee86e450abbd4ac1877cf034913f0c20f91"
+    "sha256": "6c1ed678e03fb8c6082d70145ad490b0e60182299ee3b66239f83f40485c1919"
   },
   {
     "name": "rust",
@@ -237,7 +527,17 @@
     "description": "Rust compiler and Cargo",
     "category": "languages",
     "url": "rust-1.0.0-termux.sfx",
-    "sha256": "7efbcc7052b4ee3456660cb384524f9510e8bb1cf86422d1d912584b818c867a"
+    "sha256": "24822ee612a439b8166ddc0da2c9c56f5d56e965f9bb556a1ae91b561137b641"
+  },
+  {
+    "name": "screen",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Terminal session manager",
+    "category": "shell",
+    "url": "screen-1.0.0-termux.sfx",
+    "sha256": "a8ed983f547c9666ead8755cd0c67c269b3580c53bd0a967e6cb3f2dab335e8d"
   },
   {
     "name": "sfax-build-sfx",
@@ -249,6 +549,36 @@
     "sha256": "301c0c75f49e8c1befb80aa67ea5fa3d28db7ed49c1398066478fcefd4fdab97"
   },
   {
+    "name": "shellcheck",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Shell script static analyzer",
+    "category": "development",
+    "url": "shellcheck-1.0.0-termux.sfx",
+    "sha256": "04ee5bf36b2cf6a42a95ecb3a50907ebe059164fe51fa27a9ef7c2e3a4550130"
+  },
+  {
+    "name": "shfmt",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Shell script formatter",
+    "category": "development",
+    "url": "shfmt-1.0.0-termux.sfx",
+    "sha256": "6e5d88d55256aedcd78380894862a31bf442625166001538939c0a4c3bb9ac91"
+  },
+  {
+    "name": "socat",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Multipurpose data relay utility",
+    "category": "network",
+    "url": "socat-1.0.0-termux.sfx",
+    "sha256": "42fef8f1cbeb31efcbc65c69ad0c4423db92aeb9bbde8353c5e740304edad792"
+  },
+  {
     "name": "sqlite",
     "version": "1.0.0",
     "architecture": "all",
@@ -256,7 +586,27 @@
     "description": "SQLite database engine and CLI",
     "category": "database",
     "url": "sqlite-1.0.0-termux.sfx",
-    "sha256": "3bd6b0e8fd5719855cd437189dfc7cd16988a3bbaf911bb9e3c667f97126eec1"
+    "sha256": "b940e33ce6d9d463ee4d161532b47652427e509aa329b366797ec7fc9470e7a6"
+  },
+  {
+    "name": "starship",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Cross-shell prompt",
+    "category": "shell",
+    "url": "starship-1.0.0-termux.sfx",
+    "sha256": "4ea596c5ba2a19dc684fde9e66842f7baac99b67357536b8589e090ec6819908"
+  },
+  {
+    "name": "strace",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "System call tracer",
+    "category": "development",
+    "url": "strace-1.0.0-termux.sfx",
+    "sha256": "f4acf51acf74b2e0f8cdceea13a23e150c7be779db105738540a2caf55cc2b94"
   },
   {
     "name": "system-monitor",
@@ -266,7 +616,7 @@
     "description": "htop and process monitoring tools",
     "category": "system",
     "url": "system-monitor-1.0.0-termux.sfx",
-    "sha256": "3fe28de0384eb46e5503d27aef81cc3c67b85369774447ac603e5a6f4b380452"
+    "sha256": "4b43a842061a3dba18faad89bb376baa0ccc55c4cfed0501bb3bd84fb1b763e2"
   },
   {
     "name": "termux-api-tools",
@@ -276,7 +626,7 @@
     "description": "Termux:API command-line client",
     "category": "android",
     "url": "termux-api-tools-1.0.0-termux.sfx",
-    "sha256": "703985f8729a93ad3e649ba3552d88a992cf07a194e90d415a4a4740eba7864d"
+    "sha256": "6744b9f6a943cbdd3a1ed264d504dfae4a30f2cf88b2e1da68f356213867aa66"
   },
   {
     "name": "text-editors",
@@ -286,7 +636,27 @@
     "description": "Nano, Vim and less terminal tools",
     "category": "utilities",
     "url": "text-editors-1.0.0-termux.sfx",
-    "sha256": "022694c91de5a93688166f1bd58298dc351b9990bae55e27d5943beb892e247e"
+    "sha256": "aa8a340aaaec4447877f82cf7c0bd0f7743c25b77c8e2dc00ac8e4a118433aa3"
+  },
+  {
+    "name": "tmux",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Terminal multiplexer",
+    "category": "shell",
+    "url": "tmux-1.0.0-termux.sfx",
+    "sha256": "d6555ede907bc28db5465bce891df38ba17aea400d3bbeb7c3806a764e703f3f"
+  },
+  {
+    "name": "traceroute",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Network route tracing utility",
+    "category": "network",
+    "url": "traceroute-1.0.0-termux.sfx",
+    "sha256": "00fc47eddeacb54e5720c2d25731251dab8511ffe0dc7f14d31d09c98d568392"
   },
   {
     "name": "tree",
@@ -296,7 +666,17 @@
     "description": "Directory tree viewer",
     "category": "utilities",
     "url": "tree-1.0.0-termux.sfx",
-    "sha256": "82c70f4f441f0904c893edde19d39fa6f763f41eb91e0ef89f9a48a371b6a29e"
+    "sha256": "959bb00254cab35f0afa2e37bcc395f29958a3496a89f6992ee6ef07329f2bc1"
+  },
+  {
+    "name": "units",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Unit conversion calculator",
+    "category": "utilities",
+    "url": "units-1.0.0-termux.sfx",
+    "sha256": "51701e038a740ae89294a3fe6c25ac011f9e07f5ae4e8a41c3091882c9d5116e"
   },
   {
     "name": "web-server",
@@ -306,7 +686,7 @@
     "description": "Nginx web server",
     "category": "servers",
     "url": "web-server-1.0.0-termux.sfx",
-    "sha256": "095b3dc281ca729309731bc9bed472e91c89400c488f218f09ef1d222162428b"
+    "sha256": "58fb4d504148b93377c4178f977798bb79cd92dbf9125d3000d9c9ee0f8aa4b5"
   },
   {
     "name": "zgames-pkg",
@@ -316,5 +696,25 @@
     "description": "Installs zgames with the Termux package manager",
     "url": "zgames-pkg-1.0.0-termux.sfx",
     "sha256": "779efc4efc609f7e8a4f0b07d5216e014e5b6c2f760bf8ea666e34d7aefa2056"
+  },
+  {
+    "name": "zoxide",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Smarter directory navigation",
+    "category": "shell",
+    "url": "zoxide-1.0.0-termux.sfx",
+    "sha256": "4f6d1b59e8a9bb633f747af69563fe1d1f7fc625321ecfc767362d0e1aa72c06"
+  },
+  {
+    "name": "zsh",
+    "version": "1.0.0",
+    "architecture": "all",
+    "dependencies": [],
+    "description": "Z shell",
+    "category": "shell",
+    "url": "zsh-1.0.0-termux.sfx",
+    "sha256": "b33f7eaea4b76d6906b385d20092766ff5b345507e29d4770f1282e6192c1a67"
   }
 ]
