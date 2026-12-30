@@ -1,105 +1,41 @@
 [
   {
-    "name": "openjdk-17",
+    "name": "age",
     "version": "1.0.0",
-    "description": "Java 17 runtime and development tools",
-    "category": "languages",
+    "description": "Simple file encryption tool",
+    "category": "security",
     "termux_packages": [
-      "openjdk-17"
+      "age"
     ]
   },
   {
-    "name": "python",
+    "name": "android-platform-tools",
     "version": "1.0.0",
-    "description": "Python 3 interpreter and pip",
-    "category": "languages",
+    "description": "ADB and Fastboot platform tools",
+    "category": "android",
     "termux_packages": [
-      "python",
-      "python-pip"
+      "android-tools"
     ]
   },
   {
-    "name": "nodejs",
+    "name": "archive-toolkit",
     "version": "1.0.0",
-    "description": "Node.js JavaScript runtime and npm",
-    "category": "languages",
+    "description": "ZIP, unzip, tar and 7-Zip utilities",
+    "category": "utilities",
     "termux_packages": [
-      "nodejs"
+      "zip",
+      "unzip",
+      "tar",
+      "p7zip"
     ]
   },
   {
-    "name": "git",
+    "name": "aria2",
     "version": "1.0.0",
-    "description": "Git version control",
-    "category": "development",
+    "description": "Multi-protocol download utility",
+    "category": "network",
     "termux_packages": [
-      "git"
-    ]
-  },
-  {
-    "name": "clang-toolchain",
-    "version": "1.0.0",
-    "description": "Clang, Make, CMake and Ninja build tools",
-    "category": "development",
-    "termux_packages": [
-      "clang",
-      "make",
-      "cmake",
-      "ninja"
-    ]
-  },
-  {
-    "name": "rust",
-    "version": "1.0.0",
-    "description": "Rust compiler and Cargo",
-    "category": "languages",
-    "termux_packages": [
-      "rust"
-    ]
-  },
-  {
-    "name": "golang",
-    "version": "1.0.0",
-    "description": "Go compiler and tools",
-    "category": "languages",
-    "termux_packages": [
-      "golang"
-    ]
-  },
-  {
-    "name": "ruby",
-    "version": "1.0.0",
-    "description": "Ruby interpreter and RubyGems",
-    "category": "languages",
-    "termux_packages": [
-      "ruby"
-    ]
-  },
-  {
-    "name": "php",
-    "version": "1.0.0",
-    "description": "PHP CLI runtime",
-    "category": "languages",
-    "termux_packages": [
-      "php"
-    ]
-  },
-  {
-    "name": "perl",
-    "version": "1.0.0",
-    "description": "Perl interpreter",
-    "category": "languages",
-    "termux_packages": [
-      "perl"
-    ]
-  },
-  {
-    "name": "lua",
-    "version": "1.0.0",
-    "description": "Lua interpreter",
-    "category": "languages",
-    "termux_packages": [
-      "lua"
+      "aria2"
     ]
   },
   {
@@ -117,66 +53,51 @@
     ]
   },
   {
-    "name": "network-toolkit",
+    "name": "bat",
     "version": "1.0.0",
-    "description": "curl, wget, OpenSSH and rsync",
-    "category": "network",
-    "termux_packages": [
-      "curl",
-      "wget",
-      "openssh",
-      "rsync"
-    ]
-  },
-  {
-    "name": "archive-toolkit",
-    "version": "1.0.0",
-    "description": "ZIP, unzip, tar and 7-Zip utilities",
+    "description": "Syntax-highlighted cat replacement",
     "category": "utilities",
     "termux_packages": [
-      "zip",
-      "unzip",
-      "tar",
-      "p7zip"
+      "bat"
     ]
   },
   {
-    "name": "media-toolkit",
+    "name": "btop",
     "version": "1.0.0",
-    "description": "FFmpeg and ImageMagick command-line tools",
-    "category": "media",
+    "description": "Interactive resource monitor",
+    "category": "system",
     "termux_packages": [
-      "ffmpeg",
-      "imagemagick"
+      "btop"
     ]
   },
   {
-    "name": "text-editors",
+    "name": "clang-toolchain",
     "version": "1.0.0",
-    "description": "Nano, Vim and less terminal tools",
-    "category": "utilities",
+    "description": "Clang, Make, CMake and Ninja build tools",
+    "category": "development",
     "termux_packages": [
-      "nano",
-      "vim",
-      "less"
+      "clang",
+      "make",
+      "cmake",
+      "ninja"
     ]
   },
   {
-    "name": "sqlite",
+    "name": "cmatrix",
     "version": "1.0.0",
-    "description": "SQLite database engine and CLI",
-    "category": "database",
+    "description": "Terminal matrix-style display",
+    "category": "fun",
     "termux_packages": [
-      "sqlite"
+      "cmatrix"
     ]
   },
   {
-    "name": "postgresql-client",
+    "name": "cowsay",
     "version": "1.0.0",
-    "description": "PostgreSQL client tools",
-    "category": "database",
+    "description": "Configurable terminal speech bubble",
+    "category": "fun",
     "termux_packages": [
-      "postgresql"
+      "cowsay"
     ]
   },
   {
@@ -190,31 +111,57 @@
     ]
   },
   {
-    "name": "system-monitor",
+    "name": "doxygen",
     "version": "1.0.0",
-    "description": "htop and process monitoring tools",
+    "description": "Source code documentation generator",
+    "category": "development",
+    "termux_packages": [
+      "doxygen"
+    ]
+  },
+  {
+    "name": "eza",
+    "version": "1.0.0",
+    "description": "Modern ls replacement",
+    "category": "utilities",
+    "termux_packages": [
+      "eza"
+    ]
+  },
+  {
+    "name": "fastfetch",
+    "version": "1.0.0",
+    "description": "Modern system information display",
     "category": "system",
     "termux_packages": [
-      "htop",
-      "procps"
+      "fastfetch"
     ]
   },
   {
-    "name": "android-platform-tools",
+    "name": "fd",
     "version": "1.0.0",
-    "description": "ADB and Fastboot platform tools",
-    "category": "android",
+    "description": "Fast user-friendly file finder",
+    "category": "utilities",
     "termux_packages": [
-      "android-tools"
+      "fd"
     ]
   },
   {
-    "name": "termux-api-tools",
+    "name": "figlet",
     "version": "1.0.0",
-    "description": "Termux:API command-line client",
-    "category": "android",
+    "description": "ASCII text banner generator",
+    "category": "fun",
     "termux_packages": [
-      "termux-api"
+      "figlet"
+    ]
+  },
+  {
+    "name": "fish",
+    "version": "1.0.0",
+    "description": "Friendly interactive shell",
+    "category": "shell",
+    "termux_packages": [
+      "fish"
     ]
   },
   {
@@ -228,12 +175,269 @@
     ]
   },
   {
+    "name": "fortune",
+    "version": "1.0.0",
+    "description": "Random quotation generator",
+    "category": "fun",
+    "termux_packages": [
+      "fortune"
+    ]
+  },
+  {
+    "name": "fzf",
+    "version": "1.0.0",
+    "description": "Command-line fuzzy finder",
+    "category": "shell",
+    "termux_packages": [
+      "fzf"
+    ]
+  },
+  {
+    "name": "gdb",
+    "version": "1.0.0",
+    "description": "GNU debugger",
+    "category": "development",
+    "termux_packages": [
+      "gdb"
+    ]
+  },
+  {
+    "name": "git",
+    "version": "1.0.0",
+    "description": "Git version control",
+    "category": "development",
+    "termux_packages": [
+      "git"
+    ]
+  },
+  {
+    "name": "gnupg",
+    "version": "1.0.0",
+    "description": "OpenPGP encryption and signing tools",
+    "category": "security",
+    "termux_packages": [
+      "gnupg"
+    ]
+  },
+  {
+    "name": "golang",
+    "version": "1.0.0",
+    "description": "Go compiler and tools",
+    "category": "languages",
+    "termux_packages": [
+      "golang"
+    ]
+  },
+  {
+    "name": "graphviz",
+    "version": "1.0.0",
+    "description": "Graph visualization tools",
+    "category": "development",
+    "termux_packages": [
+      "graphviz"
+    ]
+  },
+  {
+    "name": "httpie",
+    "version": "1.0.0",
+    "description": "HTTPie command-line HTTP client",
+    "category": "network",
+    "termux_packages": [
+      "httpie"
+    ]
+  },
+  {
+    "name": "iperf3",
+    "version": "1.0.0",
+    "description": "Network throughput measurement tool",
+    "category": "network",
+    "termux_packages": [
+      "iperf3"
+    ]
+  },
+  {
+    "name": "jq",
+    "version": "1.0.0",
+    "description": "jq JSON processor",
+    "category": "utilities",
+    "termux_packages": [
+      "jq"
+    ]
+  },
+  {
+    "name": "libxml2-tools",
+    "version": "1.0.0",
+    "description": "XML command-line utilities",
+    "category": "documents",
+    "termux_packages": [
+      "libxml2"
+    ]
+  },
+  {
+    "name": "lldb",
+    "version": "1.0.0",
+    "description": "LLVM debugger",
+    "category": "development",
+    "termux_packages": [
+      "lldb"
+    ]
+  },
+  {
+    "name": "ltrace",
+    "version": "1.0.0",
+    "description": "Dynamic library call tracer",
+    "category": "development",
+    "termux_packages": [
+      "ltrace"
+    ]
+  },
+  {
+    "name": "lua",
+    "version": "1.0.0",
+    "description": "Lua interpreter",
+    "category": "languages",
+    "termux_packages": [
+      "lua"
+    ]
+  },
+  {
+    "name": "media-toolkit",
+    "version": "1.0.0",
+    "description": "FFmpeg and ImageMagick command-line tools",
+    "category": "media",
+    "termux_packages": [
+      "ffmpeg",
+      "imagemagick"
+    ]
+  },
+  {
     "name": "mesa-tools",
     "version": "1.0.0",
     "description": "Mesa graphics libraries and utilities",
     "category": "graphics",
     "termux_packages": [
       "mesa"
+    ]
+  },
+  {
+    "name": "mosh",
+    "version": "1.0.0",
+    "description": "Mobile shell for resilient remote sessions",
+    "category": "network",
+    "termux_packages": [
+      "mosh"
+    ]
+  },
+  {
+    "name": "mtr",
+    "version": "1.0.0",
+    "description": "Network diagnostics and route monitor",
+    "category": "network",
+    "termux_packages": [
+      "mtr"
+    ]
+  },
+  {
+    "name": "ncdu",
+    "version": "1.0.0",
+    "description": "Disk usage analyzer",
+    "category": "system",
+    "termux_packages": [
+      "ncdu"
+    ]
+  },
+  {
+    "name": "netcat",
+    "version": "1.0.0",
+    "description": "TCP and UDP connection utility",
+    "category": "network",
+    "termux_packages": [
+      "netcat-openbsd"
+    ]
+  },
+  {
+    "name": "network-toolkit",
+    "version": "1.0.0",
+    "description": "curl, wget, OpenSSH and rsync",
+    "category": "network",
+    "termux_packages": [
+      "curl",
+      "wget",
+      "openssh",
+      "rsync"
+    ]
+  },
+  {
+    "name": "nodejs",
+    "version": "1.0.0",
+    "description": "Node.js JavaScript runtime and npm",
+    "category": "languages",
+    "termux_packages": [
+      "nodejs"
+    ]
+  },
+  {
+    "name": "openjdk-17",
+    "version": "1.0.0",
+    "description": "Java 17 runtime and development tools",
+    "category": "languages",
+    "termux_packages": [
+      "openjdk-17"
+    ]
+  },
+  {
+    "name": "openssl-tool",
+    "version": "1.0.0",
+    "description": "OpenSSL command-line tools",
+    "category": "security",
+    "termux_packages": [
+      "openssl-tool"
+    ]
+  },
+  {
+    "name": "pandoc",
+    "version": "1.0.0",
+    "description": "Universal document converter",
+    "category": "documents",
+    "termux_packages": [
+      "pandoc"
+    ]
+  },
+  {
+    "name": "perl",
+    "version": "1.0.0",
+    "description": "Perl interpreter",
+    "category": "languages",
+    "termux_packages": [
+      "perl"
+    ]
+  },
+  {
+    "name": "php",
+    "version": "1.0.0",
+    "description": "PHP CLI runtime",
+    "category": "languages",
+    "termux_packages": [
+      "php"
+    ]
+  },
+  {
+    "name": "postgresql-client",
+    "version": "1.0.0",
+    "description": "PostgreSQL client tools",
+    "category": "database",
+    "termux_packages": [
+      "postgresql"
+    ]
+  },
+  {
+    "name": "python",
+    "version": "1.0.0",
+    "description": "Python 3 interpreter and pip",
+    "category": "languages",
+    "termux_packages": [
+      "python",
+      "python-pip"
     ]
   },
   {
@@ -248,30 +452,159 @@
     ]
   },
   {
-    "name": "web-server",
+    "name": "rclone",
     "version": "1.0.0",
-    "description": "Nginx web server",
-    "category": "servers",
-    "termux_packages": [
-      "nginx"
-    ]
-  },
-  {
-    "name": "httpie",
-    "version": "1.0.0",
-    "description": "HTTPie command-line HTTP client",
+    "description": "Cloud storage synchronization tool",
     "category": "network",
     "termux_packages": [
-      "httpie"
+      "rclone"
     ]
   },
   {
-    "name": "jq",
+    "name": "ripgrep",
     "version": "1.0.0",
-    "description": "jq JSON processor",
+    "description": "Fast recursive text search",
+    "category": "development",
+    "termux_packages": [
+      "ripgrep"
+    ]
+  },
+  {
+    "name": "rsync",
+    "version": "1.0.0",
+    "description": "Rsync file synchronization utility",
+    "category": "network",
+    "termux_packages": [
+      "rsync"
+    ]
+  },
+  {
+    "name": "ruby",
+    "version": "1.0.0",
+    "description": "Ruby interpreter and RubyGems",
+    "category": "languages",
+    "termux_packages": [
+      "ruby"
+    ]
+  },
+  {
+    "name": "rust",
+    "version": "1.0.0",
+    "description": "Rust compiler and Cargo",
+    "category": "languages",
+    "termux_packages": [
+      "rust"
+    ]
+  },
+  {
+    "name": "screen",
+    "version": "1.0.0",
+    "description": "Terminal session manager",
+    "category": "shell",
+    "termux_packages": [
+      "screen"
+    ]
+  },
+  {
+    "name": "shellcheck",
+    "version": "1.0.0",
+    "description": "Shell script static analyzer",
+    "category": "development",
+    "termux_packages": [
+      "shellcheck"
+    ]
+  },
+  {
+    "name": "shfmt",
+    "version": "1.0.0",
+    "description": "Shell script formatter",
+    "category": "development",
+    "termux_packages": [
+      "shfmt"
+    ]
+  },
+  {
+    "name": "socat",
+    "version": "1.0.0",
+    "description": "Multipurpose data relay utility",
+    "category": "network",
+    "termux_packages": [
+      "socat"
+    ]
+  },
+  {
+    "name": "sqlite",
+    "version": "1.0.0",
+    "description": "SQLite database engine and CLI",
+    "category": "database",
+    "termux_packages": [
+      "sqlite"
+    ]
+  },
+  {
+    "name": "starship",
+    "version": "1.0.0",
+    "description": "Cross-shell prompt",
+    "category": "shell",
+    "termux_packages": [
+      "starship"
+    ]
+  },
+  {
+    "name": "strace",
+    "version": "1.0.0",
+    "description": "System call tracer",
+    "category": "development",
+    "termux_packages": [
+      "strace"
+    ]
+  },
+  {
+    "name": "system-monitor",
+    "version": "1.0.0",
+    "description": "htop and process monitoring tools",
+    "category": "system",
+    "termux_packages": [
+      "htop",
+      "procps"
+    ]
+  },
+  {
+    "name": "termux-api-tools",
+    "version": "1.0.0",
+    "description": "Termux:API command-line client",
+    "category": "android",
+    "termux_packages": [
+      "termux-api"
+    ]
+  },
+  {
+    "name": "text-editors",
+    "version": "1.0.0",
+    "description": "Nano, Vim and less terminal tools",
     "category": "utilities",
     "termux_packages": [
-      "jq"
+      "nano",
+      "vim",
+      "less"
+    ]
+  },
+  {
+    "name": "tmux",
+    "version": "1.0.0",
+    "description": "Terminal multiplexer",
+    "category": "shell",
+    "termux_packages": [
+      "tmux"
+    ]
+  },
+  {
+    "name": "traceroute",
+    "version": "1.0.0",
+    "description": "Network route tracing utility",
+    "category": "network",
+    "termux_packages": [
+      "traceroute"
     ]
   },
   {
@@ -284,12 +617,39 @@
     ]
   },
   {
-    "name": "rsync",
+    "name": "units",
     "version": "1.0.0",
-    "description": "Rsync file synchronization utility",
-    "category": "network",
+    "description": "Unit conversion calculator",
+    "category": "utilities",
     "termux_packages": [
-      "rsync"
+      "units"
+    ]
+  },
+  {
+    "name": "web-server",
+    "version": "1.0.0",
+    "description": "Nginx web server",
+    "category": "servers",
+    "termux_packages": [
+      "nginx"
+    ]
+  },
+  {
+    "name": "zoxide",
+    "version": "1.0.0",
+    "description": "Smarter directory navigation",
+    "category": "shell",
+    "termux_packages": [
+      "zoxide"
+    ]
+  },
+  {
+    "name": "zsh",
+    "version": "1.0.0",
+    "description": "Z shell",
+    "category": "shell",
+    "termux_packages": [
+      "zsh"
     ]
   }
 ]
